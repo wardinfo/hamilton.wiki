@@ -10,7 +10,7 @@ The target market for our project is entitled to new citizens and people that ar
 * Form to generate personalized data
 * Search Functionality
 # Back-end
-*	Using a Model-View-Controller  
+* Using a Model-View-Controller  
     * Sending requests that will generate specific information  
     * Using a database with all information on wards, and census 2016 of Hamilton
 # Resources Used

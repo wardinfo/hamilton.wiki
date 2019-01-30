@@ -1,4 +1,4 @@
-Welcome to the Hamilton Ward wiki!
+Welcome to the Hamilton Ward Info wiki!
 
 Aaron Proctor, 000390303  
 Andrew Panko, 000394436  

@@ -8,7 +8,7 @@ The target market for our project is entitled to new citizens and people that ar
 * Welcome page
 * Interactive map of Hamilton
 * Form to generate personalized data
-* Search Functionality
+* Sort Functionality
 # Back-end
 * Using a Model-View-Controller  
     * Sending requests that will generate specific information  
